@@ -93,9 +93,10 @@ diabetes-ml-project/
 |--------|---------|
 | `main` | Stable, reviewed code only |
 | `feature/eda` | Exploratory Data Analysis |
-| `feature/preprocessing` | Data Cleaning & Feature Engineering |
-| `feature/modeling` | Model Training |
-| `feature/evaluation` | Metrics & Visualizations |
+| `feature/hypothesis_test` | Hypothesis_test |
+| `feature/model_training_1` | Hypothesis testing, & logistic regression, Random forest modeling |
+| `feature/model_training_2` | Decision Tree & SVM modeling |
+| `feature/evaluation` | Evaluation & Feature Importance |
 
 ---
 ## Team
@@ -114,7 +115,7 @@ diabetes-ml-project/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/your-username/diabetes-ml-project.git
+git clone https://github.com/SaranyaNarayana/diabetes-ml-project.git
 cd diabetes-ml-project
 ```
 
