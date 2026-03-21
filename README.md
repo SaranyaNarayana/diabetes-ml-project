@@ -92,7 +92,7 @@ diabetes-ml-project/
 | Branch | Purpose |
 |--------|---------|
 | `main` | Stable, reviewed code only |
-| `feature/eda` | Exploratory Data Analysis |
+| `feature/EDA_analysis` | Exploratory Data Analysis |
 | `feature/hypothesis_test` | Hypothesis_test |
 | `feature/model_training_1` | Logistic regression, Random forest modeling |
 | `feature/model_training_2` | Decision Tree & SVM modeling |
